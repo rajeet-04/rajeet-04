@@ -350,23 +350,18 @@ Below is a combined list (public + private) pulled from your GitHub summary. Thi
 
 <div align="center">
 
-<!-- Dynamic stats: primary (live) image fetches on each README render. Fallback below. -->
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=rajeet-04&show_icons=true&theme=tokyonight&cache_seconds=60)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <img alt="GitHub stats and contribution streaks" src="./assets/stats-light.svg" width="100%">
+</picture>
 
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=rajeet-04&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rajeet-04&theme=tokyonight&layout=compact)
-
-<details>
-<summary>Fallback: locally committed stats (used when the live card fails to render)</summary>
-
-![GitHub Stats Fallback](./gh_stats.svg)
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
+  <img alt="Top languages" src="./assets/languages-light.svg" width="100%">
+</picture>
 
 </div>
 
-> NOTE: If the external GitHub Readme Stats service is unavailable or paused, this repository uses a workflow fallback to generate a local `gh_stats.svg` by querying the GitHub API (GraphQL). To include private repo metrics in fallback mode, add a personal access token secret (`GH_PAT`) in the repository and give it repo-level read access (or fine-grained token with `Contents: Read & write` permission for the repo(s)).
 ---
 
 ## 🎯 Current Focus & Learning Path
@@ -445,7 +440,10 @@ graph TD
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rajeet-04&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Activity)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img alt="Contribution activity over the last 31 days" src="./assets/activity-light.svg" width="100%">
+</picture>
 
 </div>
 

@@ -66,7 +66,7 @@ jobs:
           # Print whether GH_PAT is provided (without revealing the token)
           if [ -z "${GH_PAT:-}" ]; then echo "GH_PAT not available"; else echo "GH_PAT available"; fi
           node ./scripts/update_repos.js
-          node ./scripts/fetch_stats.js
+          node ./scripts/build_cards.js
 
       - name: Commit & push changes (manual git)
         working-directory: repo
@@ -78,7 +78,7 @@ jobs:
           # Configure a local committer identity so git commit won't fail in the runner
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add README.md gh_stats.svg || true
+          git add README.md assets
           if git diff --staged --quiet; then
             echo "No changes to commit"
             exit 0
