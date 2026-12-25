@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="316" viewBox="0 0 846 316" role="img" aria-label="3,664 contributions in the last 52 weeks, peaking at 468 in the week of 12 Sep.">
+<title>3,664 contributions in the last 52 weeks, peaking at 468 in the week of 12 Sep.</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.fg{fill:#e6edf3}.muted{fill:#9198a1}.h{font-size:16px;font-weight:600}.s{font-size:13px}
+.rise{animation:rise .7s cubic-bezier(.16,1,.3,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+
+.draw{stroke-dasharray:100;animation:draw 2.2s .3s linear backwards}
+@keyframes draw{from{stroke-dashoffset:100}}
+.wipe{transform-origin:64px 0;animation:wipe 2.2s .3s linear backwards}
+@keyframes wipe{from{transform:scaleX(0)}}
+.dot{animation:pop .35s ease-out backwards}
+@keyframes pop{from{opacity:0}}
+.comet{animation:comet 7s 3s linear infinite backwards}
+@keyframes comet{0%{stroke-dashoffset:6}45%,100%{stroke-dashoffset:-100}}
+.ping{animation:ping 2.4s 2.5s ease-out infinite}
+@keyframes ping{0%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(3.2)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.loop{display:none}}
+</style>
+<rect x=".5" y=".5" width="845" height="315" rx="6" fill="#0d1117" stroke="#30363d"/>
+
+<text x="32" y="40" class="fg h">Contributions per week</text>
+<text x="814" y="40" text-anchor="end" class="muted s">3,664 in the last 52 weeks</text>
+<path d="M64 270H814" stroke="#21262d"/><text x="52" y="274" text-anchor="end" class="muted s">0</text>
+<path d="M64 220H814" stroke="#21262d"/><text x="52" y="224" text-anchor="end" class="muted s">200</text>
+<path d="M64 170H814" stroke="#21262d"/><text x="52" y="174" text-anchor="end" class="muted s">400</text>
+<path d="M64 120H814" stroke="#21262d"/><text x="52" y="124" text-anchor="end" class="muted s">600</text>
+<path d="M64 70H814" stroke="#21262d"/><text x="52" y="74" text-anchor="end" class="muted s">800</text>
+<text x="78.70588235294117" y="296" text-anchor="middle" class="muted s">Jan</text><text x="152.23529411764707" y="296" text-anchor="middle" class="muted s">Feb</text><text x="211.05882352941177" y="296" text-anchor="middle" class="muted s">Mar</text><text x="269.88235294117646" y="296" text-anchor="middle" class="muted s">Apr</text><text x="328.70588235294116" y="296" text-anchor="middle" class="muted s">May</text><text x="402.2352941176471" y="296" text-anchor="middle" class="muted s">Jun</text><text x="461.05882352941177" y="296" text-anchor="middle" class="muted s">Jul</text><text x="519.8823529411765" y="296" text-anchor="middle" class="muted s">Aug</text><text x="593.4117647058823" y="296" text-anchor="middle" class="muted s">Sep</text><text x="652.2352941176471" y="296" text-anchor="middle" class="muted s">Oct</text><text x="725.7647058823529" y="296" text-anchor="middle" class="muted s">Nov</text><text x="784.5882352941177" y="296" text-anchor="middle" class="muted s">Dec</text>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb950" stop-opacity=".32"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></linearGradient>
+<clipPath id="wipe"><rect class="wipe" x="64" y="60" width="750" height="211"/></clipPath>
+<path d="M64.0 262.8L78.7 262.8L93.4 268.0L108.1 267.8L122.8 266.8L137.5 262.8L152.2 266.0L166.9 260.0L181.6 265.8L196.4 227.5L211.1 247.8L225.8 263.3L240.5 265.8L255.2 212.3L269.9 265.3L284.6 257.8L299.3 258.5L314.0 263.0L328.7 270.0L343.4 268.8L358.1 265.3L372.8 259.0L387.5 250.3L402.2 265.8L416.9 268.5L431.6 268.3L446.4 268.5L461.1 268.8L475.8 261.5L490.5 262.5L505.2 261.8L519.9 265.3L534.6 230.3L549.3 235.0L564.0 166.0L578.7 268.0L593.4 269.5L608.1 153.0L622.8 233.8L637.5 155.0L652.2 242.0L666.9 262.3L681.6 262.0L696.4 268.0L711.1 269.8L725.8 228.3L740.5 256.8L755.2 246.8L769.9 267.0L784.6 252.0L799.3 260.8L814.0 250.5L814 270L64 270Z" fill="url(#fade)" clip-path="url(#wipe)"/>
+<path class="draw" d="M64.0 262.8L78.7 262.8L93.4 268.0L108.1 267.8L122.8 266.8L137.5 262.8L152.2 266.0L166.9 260.0L181.6 265.8L196.4 227.5L211.1 247.8L225.8 263.3L240.5 265.8L255.2 212.3L269.9 265.3L284.6 257.8L299.3 258.5L314.0 263.0L328.7 270.0L343.4 268.8L358.1 265.3L372.8 259.0L387.5 250.3L402.2 265.8L416.9 268.5L431.6 268.3L446.4 268.5L461.1 268.8L475.8 261.5L490.5 262.5L505.2 261.8L519.9 265.3L534.6 230.3L549.3 235.0L564.0 166.0L578.7 268.0L593.4 269.5L608.1 153.0L622.8 233.8L637.5 155.0L652.2 242.0L666.9 262.3L681.6 262.0L696.4 268.0L711.1 269.8L725.8 228.3L740.5 256.8L755.2 246.8L769.9 267.0L784.6 252.0L799.3 260.8L814.0 250.5" pathLength="100" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="loop comet" d="M64.0 262.8L78.7 262.8L93.4 268.0L108.1 267.8L122.8 266.8L137.5 262.8L152.2 266.0L166.9 260.0L181.6 265.8L196.4 227.5L211.1 247.8L225.8 263.3L240.5 265.8L255.2 212.3L269.9 265.3L284.6 257.8L299.3 258.5L314.0 263.0L328.7 270.0L343.4 268.8L358.1 265.3L372.8 259.0L387.5 250.3L402.2 265.8L416.9 268.5L431.6 268.3L446.4 268.5L461.1 268.8L475.8 261.5L490.5 262.5L505.2 261.8L519.9 265.3L534.6 230.3L549.3 235.0L564.0 166.0L578.7 268.0L593.4 269.5L608.1 153.0L622.8 233.8L637.5 155.0L652.2 242.0L666.9 262.3L681.6 262.0L696.4 268.0L711.1 269.8L725.8 228.3L740.5 256.8L755.2 246.8L769.9 267.0L784.6 252.0L799.3 260.8L814.0 250.5" pathLength="100" fill="none" stroke="#aff5b4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 200" stroke-dashoffset="6"/>
+<circle class="dot" cx="64.0" cy="262.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.30s"/>
+<circle class="dot" cx="78.7" cy="262.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.34s"/>
+<circle class="dot" cx="93.4" cy="268.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.38s"/>
+<circle class="dot" cx="108.1" cy="267.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.43s"/>
+<circle class="dot" cx="122.8" cy="266.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.47s"/>
+<circle class="dot" cx="137.5" cy="262.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.51s"/>
+<circle class="dot" cx="152.2" cy="266.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.55s"/>
+<circle class="dot" cx="166.9" cy="260.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.60s"/>
+<circle class="dot" cx="181.6" cy="265.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.64s"/>
+<circle class="dot" cx="196.4" cy="227.5" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.68s"/>
+<circle class="dot" cx="211.1" cy="247.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.72s"/>
+<circle class="dot" cx="225.8" cy="263.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.77s"/>
+<circle class="dot" cx="240.5" cy="265.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.81s"/>
+<circle class="dot" cx="255.2" cy="212.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.85s"/>
+<circle class="dot" cx="269.9" cy="265.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.89s"/>
+<circle class="dot" cx="284.6" cy="257.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.93s"/>
+<circle class="dot" cx="299.3" cy="258.5" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:0.98s"/>
+<circle class="dot" cx="314.0" cy="263.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.02s"/>
+<circle class="dot" cx="328.7" cy="270.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.06s"/>
+<circle class="dot" cx="343.4" cy="268.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.10s"/>
+<circle class="dot" cx="358.1" cy="265.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.15s"/>
+<circle class="dot" cx="372.8" cy="259.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.19s"/>
+<circle class="dot" cx="387.5" cy="250.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.23s"/>
+<circle class="dot" cx="402.2" cy="265.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.27s"/>
+<circle class="dot" cx="416.9" cy="268.5" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.32s"/>
+<circle class="dot" cx="431.6" cy="268.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.36s"/>
+<circle class="dot" cx="446.4" cy="268.5" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.40s"/>
+<circle class="dot" cx="461.1" cy="268.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.44s"/>
+<circle class="dot" cx="475.8" cy="261.5" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.48s"/>
+<circle class="dot" cx="490.5" cy="262.5" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.53s"/>
+<circle class="dot" cx="505.2" cy="261.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.57s"/>
+<circle class="dot" cx="519.9" cy="265.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.61s"/>
+<circle class="dot" cx="534.6" cy="230.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.65s"/>
+<circle class="dot" cx="549.3" cy="235.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.70s"/>
+<circle class="dot" cx="564.0" cy="166.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.74s"/>
+<circle class="dot" cx="578.7" cy="268.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.78s"/>
+<circle class="dot" cx="593.4" cy="269.5" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.82s"/>
+<circle class="dot" cx="608.1" cy="153.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.87s"/>
+<circle class="dot" cx="622.8" cy="233.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.91s"/>
+<circle class="dot" cx="637.5" cy="155.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.95s"/>
+<circle class="dot" cx="652.2" cy="242.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:1.99s"/>
+<circle class="dot" cx="666.9" cy="262.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.03s"/>
+<circle class="dot" cx="681.6" cy="262.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.08s"/>
+<circle class="dot" cx="696.4" cy="268.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.12s"/>
+<circle class="dot" cx="711.1" cy="269.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.16s"/>
+<circle class="dot" cx="725.8" cy="228.3" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.20s"/>
+<circle class="dot" cx="740.5" cy="256.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.25s"/>
+<circle class="dot" cx="755.2" cy="246.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.29s"/>
+<circle class="dot" cx="769.9" cy="267.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.33s"/>
+<circle class="dot" cx="784.6" cy="252.0" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.37s"/>
+<circle class="dot" cx="799.3" cy="260.8" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.42s"/>
+<circle class="dot" cx="814.0" cy="250.5" r="3" fill="#0d1117" stroke="#3fb950" stroke-width="2" style="animation-delay:2.46s"/>
+<circle class="loop ping" cx="814" cy="250.5" r="4" fill="none" stroke="#3fb950" stroke-width="2" opacity="0" style="transform-origin:814px 250.5px"/>
+<text class="fg s rise" x="608.1176470588235" y="141" text-anchor="middle" font-weight="600" style="animation-delay:2.07s">468 in the week of 12 Sep</text>
+</svg>

@@ -94,10 +94,27 @@ Offline-first semantic memory for industrial inspection robots, built on Qdrant 
   <img alt="GitHub stats and contribution streaks" src="./assets/stats-light.svg" width="100%">
 </picture>
 
+<details name="activity" open>
+<summary><b>Last 31 days</b></summary>
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img alt="Contribution activity over the last 31 days" src="./assets/activity-light.svg" width="100%">
+  <img alt="Contributions per day over the last 31 days" src="./assets/activity-light.svg" width="100%">
 </picture>
+
+</details>
+
+<details name="activity">
+<summary><b>Full year</b></summary>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-year-dark.svg">
+  <img alt="Contributions per week over the last 52 weeks" src="./assets/activity-year-light.svg" width="100%">
+</picture>
+
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">

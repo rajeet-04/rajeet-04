@@ -244,8 +244,23 @@ ${legend}`;
 @keyframes sheen{0%{transform:translateX(0)}35%,100%{transform:translateX(960px)}}`);
 }
 
-function activityCard(t, data) {
-  const days = data.lastYear.slice(-31);
+// view 'month': one point per day. view 'year': one point per week, 52 weeks ending today.
+function activityCard(t, data, view = 'month') {
+  const weekly = view === 'year';
+  const days = weekly
+    ? Array.from({ length: 52 }, (_, w) => {
+        const week = data.lastYear.slice(-364).slice(w * 7, w * 7 + 7);
+        return { date: week[0].date, n: week.reduce((s, d) => s + d.n, 0) };
+      })
+    : data.lastYear.slice(-31);
+  const period = weekly ? '52 weeks' : `${days.length} days`;
+  const month = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' });
+  const peakText = (d) => (weekly ? `${fmt(d.n)} in the week of ${day(d.date)}` : `${fmt(d.n)} on ${day(d.date)}`);
+  // X-axis: month names where a month starts, or every fifth day.
+  const ticks = days.map((d, i) => {
+    if (weekly) return i && month(d.date) !== month(days[i - 1].date) ? month(d.date) : '';
+    return (days.length - 1 - i) % 5 === 0 ? day(d.date) : '';
+  });
   const peak = Math.max(...days.map((d) => d.n), 1);
   // Round the axis up to four even steps.
   const mag = 10 ** Math.floor(Math.log10(peak / 4 || 1));
@@ -262,10 +277,10 @@ function activityCard(t, data) {
   const at = (i) => 0.3 + (2.2 * i) / days.length;
 
   const body = `
-<text x="32" y="40" class="fg h">Contribution activity</text>
-<text x="814" y="40" text-anchor="end" class="muted s">${fmt(total)} in the last ${days.length} days</text>
+<text x="32" y="40" class="fg h">${weekly ? 'Contributions per week' : 'Contributions per day'}</text>
+<text x="814" y="40" text-anchor="end" class="muted s">${fmt(total)} in the last ${period}</text>
 ${[0, 1, 2, 3, 4].map((i) => `<path d="M64 ${Y(i * step)}H814" stroke="${t.grid}"/><text x="52" y="${Y(i * step) + 4}" text-anchor="end" class="muted s">${fmt(i * step)}</text>`).join('\n')}
-${days.map((d, i) => ((days.length - 1 - i) % 5 === 0 ? `<text x="${X(i)}" y="296" text-anchor="${i === days.length - 1 ? 'end' : 'middle'}" class="muted s">${day(d.date)}</text>` : '')).join('')}
+${ticks.map((label, i) => (label ? `<text x="${X(i)}" y="296" text-anchor="${i === days.length - 1 ? 'end' : 'middle'}" class="muted s">${label}</text>` : '')).join('')}
 <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${t.accent}" stop-opacity=".32"/><stop offset="1" stop-color="${t.accent}" stop-opacity="0"/></linearGradient>
 <clipPath id="wipe"><rect class="wipe" x="64" y="60" width="750" height="211"/></clipPath>
 <path d="${line}L814 270L64 270Z" fill="url(#fade)" clip-path="url(#wipe)"/>
@@ -273,9 +288,9 @@ ${days.map((d, i) => ((days.length - 1 - i) % 5 === 0 ? `<text x="${X(i)}" y="29
 <path class="loop comet" d="${line}" pathLength="100" fill="none" stroke="${t.shine}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 200" stroke-dashoffset="6"/>
 ${pts.map(([x, y], i) => `<circle class="dot" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3" fill="${t.bg}" stroke="${t.accent}" stroke-width="2" ${delay(at(i))}/>`).join('\n')}
 <circle class="loop ping" cx="${last[0]}" cy="${last[1].toFixed(1)}" r="4" fill="none" stroke="${t.accent}" stroke-width="2" opacity="0" style="transform-origin:${last[0]}px ${last[1].toFixed(1)}px"/>
-${days[best].n ? `<text class="fg s rise" x="${Math.min(Math.max(X(best), 110), 770)}" y="${Y(days[best].n) - 12}" text-anchor="middle" font-weight="600" ${delay(at(best) + 0.2)}>${fmt(days[best].n)} on ${day(days[best].date)}</text>` : ''}`;
+${days[best].n ? `<text class="fg s rise" x="${Math.min(Math.max(X(best), 150), 720)}" y="${Y(days[best].n) - 12}" text-anchor="middle" font-weight="600" ${delay(at(best) + 0.2)}>${peakText(days[best])}</text>` : ''}`;
 
-  const label = `${fmt(total)} contributions in the last ${days.length} days, peaking at ${fmt(days[best].n)} on ${day(days[best].date, true)}.`;
+  const label = `${fmt(total)} contributions in the last ${period}, peaking at ${peakText(days[best])}.`;
   return card(t, 316, label, body, `
 .draw{stroke-dasharray:100;animation:draw 2.2s .3s linear backwards}
 @keyframes draw{from{stroke-dashoffset:100}}
@@ -320,7 +335,8 @@ async function main() {
   if (!token) throw new Error('Set GH_PAT or GITHUB_TOKEN.');
   const data = await fetchData();
   fs.mkdirSync(OUT, { recursive: true });
-  const cards = { header: headerCard, stats: statsCard, languages: languagesCard, activity: activityCard };
+  const cards = { header: headerCard, stats: statsCard, languages: languagesCard, activity: activityCard,
+    'activity-year': (t, d) => activityCard(t, d, 'year') };
   for (const [name, build] of Object.entries(cards)) {
     for (const [theme, t] of Object.entries(THEMES)) {
       fs.writeFileSync(path.join(OUT, `${name}-${theme}.svg`), build(t, data));
