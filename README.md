@@ -176,7 +176,7 @@ Offline-first semantic memory for industrial inspection robots, built on Qdrant 
 | [OFFLINE_FILE_TRANSFER](https://github.com/rajeet-04/OFFLINE_FILE_TRANSFER) | Peer-to-peer file transfer without internet access. | JavaScript · 1 ★ |
 | [sync-video-frontend](https://github.com/rajeet-04/sync-video-frontend) | Client for watching video in sync. | JavaScript |
 | [sync-video-backend](https://github.com/rajeet-04/sync-video-backend) | Server for watching video in sync. | JavaScript |
-| [rash](https://github.com/rajeet-04/rash) | Source of portfolio.rajeet.in. | TypeScript |
+| [rash](https://github.com/rajeet-04/rash) | Source of portfolio.rajeet.in. | TypeScript · 1 ★ |
 
 </details>
 
