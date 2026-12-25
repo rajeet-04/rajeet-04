@@ -133,40 +133,94 @@ Below is a combined list (public + private) pulled from your GitHub summary. Thi
 
 | Name | Visibility | Language | Last Updated | Notes |
 |------|------------|----------|--------------|-------|
-| [JUKES](https://github.com/rajeet-04/JUKES) | Public | Kotlin | 24/12/2025 | AGPL-3.0 |
+| [cachyos-ink-routes](https://github.com/rajeet-04/cachyos-ink-routes) | Private | Python | 15/12/2026 |  |
+| [leetcode-company-wise-problems](https://github.com/rajeet-04/leetcode-company-wise-problems) | Public (fork) | TypeScript | 12/12/2026 |  |
+| [ringquad](https://github.com/rajeet-04/ringquad) | Public | Python | 26/11/2026 |  |
+| [deepseek-harness](https://github.com/rajeet-04/deepseek-harness) | Public (fork) | - | 24/11/2026 | MIT |
+| [gform-answer](https://github.com/rajeet-04/gform-answer) | Private | TypeScript | 16/11/2026 |  |
+| [youtube-music-alexa-skill](https://github.com/rajeet-04/youtube-music-alexa-skill) | Public (fork) | Python | 12/11/2026 | MIT |
+| [JUKES](https://github.com/rajeet-04/JUKES) | Public | Kotlin | 12/11/2026 | AGPL-3.0 |
+| [rash](https://github.com/rajeet-04/rash) | Public | TypeScript | 12/11/2026 | MIT |
+| [ascii-math-art](https://github.com/rajeet-04/ascii-math-art) | Public | Rust | 08/11/2026 | NOASSERTION |
+| [tau-parsers-private](https://github.com/rajeet-04/tau-parsers-private) | Private | Python | 03/11/2026 |  |
+| [TIDE_BACKEND](https://github.com/rajeet-04/TIDE_BACKEND) | Public | Python | 28/10/2026 |  |
+| [ggsc_frontend](https://github.com/gambassador2025-sys/ggsc_frontend) | Public | TypeScript | 24/10/2026 |  |
+| [grag-edge](https://github.com/rajeet-04/grag-edge) | Public | Python | 30/09/2026 | GPL-3.0 |
+| [dogfood-platform](https://github.com/rajeet-04/dogfood-platform) | Public | TypeScript | 29/09/2026 | MIT |
+| [SIH162](https://github.com/rajeet-04/SIH162) | Public | TypeScript | 29/09/2026 |  |
+| [WAVES](https://github.com/rajeet-04/WAVES) | Private | Kotlin | 28/09/2026 |  |
+| [INTENTFENCE](https://github.com/rajeet-04/INTENTFENCE) | Public | Python | 28/09/2026 | AGPL-3.0 |
+| [amazon-ml-challenge-2026-er](https://github.com/rajeet-04/amazon-ml-challenge-2026-er) | Private | Python | 27/09/2026 |  |
+| [amazon-ML-26](https://github.com/rajeet-04/amazon-ML-26) | Private | Python | 24/09/2026 |  |
+| [ME](https://github.com/rajeet-04/ME) | Public | - | 23/09/2026 |  |
+| [plans](https://github.com/rajeet-04/plans) | Private | - | 19/09/2026 |  |
+| [biovolt-meta](https://github.com/rajeet-04/biovolt-meta) | Public | Python | 12/09/2026 |  |
+| [BioVolt](https://github.com/rajeet-04/BioVolt) | Private | - | 23/08/2026 |  |
+| [e-summit](https://github.com/rajeet-04/e-summit) | Private | - | 21/08/2026 |  |
+| [omni-ide](https://github.com/rajeet-04/omni-ide) | Private | TypeScript | 12/08/2026 |  |
+| [tau-flow-connect](https://github.com/rajeet-04/tau-flow-connect) | Private | TypeScript | 10/08/2026 |  |
+| [IDE](https://github.com/rajeet-04/IDE) | Private | TypeScript | 10/08/2026 |  |
+| [TinyColor](https://github.com/rajeet-04/TinyColor) | Public (fork) | - | 06/08/2026 | MIT |
+| [xpnsemaxing](https://github.com/rajeet-04/xpnsemaxing) | Private | Kotlin | 29/07/2026 |  |
+| [Technologia-2.0](https://github.com/rajeet-04/Technologia-2.0) | Private | TypeScript | 25/07/2026 |  |
+| [ocr-parse](https://github.com/rajeet-04/ocr-parse) | Private | Python | 20/07/2026 |  |
+| [GRAG-AI](https://github.com/rajeet-04/GRAG-AI) | Public | Python | 19/07/2026 | GPL-3.0 |
+| [IoT](https://github.com/rajeet-04/IoT) | Public | TypeScript | 17/07/2026 |  |
+| [Citadel-1.0](https://github.com/rajeet-04/Citadel-1.0) | Private | TypeScript | 13/07/2026 |  |
+| [citadel_regn](https://github.com/rajeet-04/citadel_regn) | Private | TypeScript | 11/07/2026 |  |
+| [EyeSee](https://github.com/rajeet-04/EyeSee) | Private | Kotlin | 01/07/2026 |  |
+| [this_studio](https://github.com/rajeet-04/this_studio) | Private | Python | 29/06/2026 |  |
+| [portfolio](https://github.com/rajeet-04/portfolio) | Public (fork) | CSS | 27/06/2026 |  |
+| [YT_VID_DOWNLOADER](https://github.com/arookiecoder-ip/YT_VID_DOWNLOADER) | Public | JavaScript | 03/06/2026 | MIT |
+| [Hopper](https://github.com/rajeet-04/Hopper) | Public | Kotlin | 30/05/2026 |  |
+| [jellyfin](https://github.com/rajeet-04/jellyfin) | Public (fork) | - | 28/05/2026 | GPL-2.0 |
+| [vexa](https://github.com/rajeet-04/vexa) | Public (fork) | - | 25/05/2026 | Apache-2.0 |
+| [BizzChat](https://github.com/rajeet-04/BizzChat) | Public | TypeScript | 24/05/2026 |  |
+| [E2Eclipse](https://github.com/rajeet-04/E2Eclipse) | Public | Kotlin | 17/05/2026 |  |
+| [bizz](https://github.com/rajeet-04/bizz) | Public | - | 23/04/2026 |  |
+| [BizChat](https://github.com/rajeet-04/BizChat) | Private | TypeScript | 18/04/2026 |  |
+| [citadel-website](https://github.com/priyanshu8493/citadel-website) | Public | TypeScript | 03/04/2026 |  |
+| [pre-cita](https://github.com/rajeet-04/pre-cita) | Public | TypeScript | 30/03/2026 |  |
+| [AI-INTERVIEW-SYSTEM](https://github.com/rajeet-04/AI-INTERVIEW-SYSTEM) | Public | Python | 28/03/2026 |  |
+| [OmniRom](https://github.com/rajeet-04/OmniRom) | Public | Python | 18/03/2026 | GPL-3.0 |
+| [TIDE-PREDICTION](https://github.com/rajeet-04/TIDE-PREDICTION) | Public | JavaScript | 03/03/2026 |  |
+| [Twin](https://github.com/rajeet-04/Twin) | Private | Jupyter Notebook | 02/03/2026 |  |
+| [RESCURE](https://github.com/rajeet-04/RESCURE) | Public | TypeScript | 01/03/2026 |  |
+| [poster-ai-healthcare](https://github.com/rajeet-04/poster-ai-healthcare) | Private | JavaScript | 23/02/2026 |  |
+| [info-guide](https://github.com/rajeet-04/info-guide) | Public | TypeScript | 17/02/2026 |  |
+| [registration_ggsc](https://github.com/Mayank8159/registration_ggsc) | Public | JavaScript | 08/02/2026 |  |
+| [registration_ggsc](https://github.com/rajeet-04/registration_ggsc) | Public (fork) | HTML | 07/02/2026 |  |
+| [qrmaze](https://github.com/Mayank8159/qrmaze) | Public | TypeScript | 04/02/2026 |  |
+| [SQL](https://github.com/rajeet-04/SQL) | Private | Shell | 30/01/2026 |  |
+| [piik.me](https://github.com/rajeet-04/piik.me) | Public (fork) | JavaScript | 28/01/2026 | GPL-3.0 |
+| [BlindUnfold](https://github.com/rajeet-04/BlindUnfold) | Public | TypeScript | 31/12/2025 | MIT |
+| [Payroll-AI-webapp](https://github.com/rajeet-04/Payroll-AI-webapp) | Public | TypeScript | 26/12/2025 | GPL-3.0 |
+| [ros-sensor-integration](https://github.com/rajeet-04/ros-sensor-integration) | Public | - | 26/12/2025 | Apache-2.0 |
+| [classroom-frontend](https://github.com/rajeet-04/classroom-frontend) | Private | JavaScript | 26/12/2025 |  |
+| [technologia](https://github.com/rajeet-04/technologia) | Private | JavaScript | 26/12/2025 |  |
+| [musox_frontend_v2](https://github.com/rajeet-04/musox_frontend_v2) | Public | JavaScript | 26/12/2025 |  |
+| [musox_archive](https://github.com/rajeet-04/musox_archive) | Public | Python | 26/12/2025 | archived |
+| [rajeet-04](https://github.com/rajeet-04/rajeet-04) | Public | JavaScript | 26/12/2025 |  |
+| [rag](https://github.com/rajeet-04/rag) | Public | Python | 26/12/2025 |  |
 | [AI-traffic-system](https://github.com/rajeet-04/AI-traffic-system) | Public | Python | 24/12/2025 | AGPL-3.0 |
-| [rajeet-04](https://github.com/rajeet-04/rajeet-04) | Public | JavaScript | 24/12/2025 |  |
 | [JUKE](https://github.com/rajeet-04/JUKE) | Private | TypeScript | 20/12/2025 |  |
-| [musox_frontend_v2](https://github.com/rajeet-04/musox_frontend_v2) | Public | JavaScript | 19/12/2025 |  |
-| [piik.me](https://github.com/rajeet-04/piik.me) | Public (fork) | JavaScript | 18/12/2025 | GPL-3.0 |
-| [rash](https://github.com/rajeet-04/rash) | Public | TypeScript | 16/12/2025 | Apache-2.0 |
-| [info-guide](https://github.com/rajeet-04/info-guide) | Public | TypeScript | 10/12/2025 |  |
-| [Payroll-AI-webapp](https://github.com/rajeet-04/Payroll-AI-webapp) | Public | TypeScript | 10/12/2025 | GPL-3.0 |
 | [Musox](https://github.com/rajeet-04/Musox) | Private | Dart | 08/12/2025 |  |
-| [musox_archive](https://github.com/rajeet-04/musox_archive) | Public | Python | 08/12/2025 | archived |
-| [classroom-frontend](https://github.com/rajeet-04/classroom-frontend) | Private | JavaScript | 08/12/2025 |  |
 | [uni-grade-marking-system](https://github.com/rajeet-04/uni-grade-marking-system) | Public | TypeScript | 04/11/2025 |  |
 | [Terminal](https://github.com/rajeet-04/Terminal) | Private | - | 31/10/2025 |  |
-| [GoogleGeminiUem](https://github.com/rajeet-04/GoogleGeminiUem) | Public (fork) | JavaScript | 31/10/2025 |  |
+| [GoogleGeminiUem](https://github.com/rajeet-04/GoogleGeminiUem) | Public | JavaScript | 31/10/2025 |  |
 | [Recipie-Rescue-Pro](https://github.com/rajeet-04/Recipie-Rescue-Pro) | Public | - | 27/10/2025 | GPL-3.0 |
 | [railway](https://github.com/rajeet-04/railway) | Public | Python | 25/10/2025 |  |
 | [ascii-art-view](https://github.com/rajeet-04/ascii-art-view) | Public (fork) | - | 25/10/2025 | MIT |
 | [railway-reservation](https://github.com/rajeet-04/railway-reservation) | Public | Python | 25/10/2025 | archived |
-| [GoogleGeminiUem](https://github.com/Mayank8159/GoogleGeminiUem) | Public | JavaScript | 24/10/2025 |  |
-| [technologia](https://github.com/rajeet-04/technologia) | Private | JavaScript | 21/10/2025 |  |
 | [player-picture-registration](https://github.com/rajeet-04/player-picture-registration) | Private | TypeScript | 17/10/2025 |  |
 | [ros-movement](https://github.com/rajeet-04/ros-movement) | Public | Shell | 14/10/2025 |  |
-| [ros-sensor-integration](https://github.com/rajeet-04/ros-sensor-integration) | Public | - | 10/10/2025 | Apache-2.0 |
 | [helper](https://github.com/rajeet-04/helper) | Private | Python | 08/10/2025 |  |
 | [gistify](https://github.com/xthxr/gistify) | Public | JavaScript | 06/10/2025 |  |
-| [E2Eclipse](https://github.com/rajeet-04/E2Eclipse) | Public | Kotlin | 06/10/2025 |  |
 | [frontend-GDSCUEM](https://github.com/rajeet-04/frontend-GDSCUEM) | Private | JavaScript | 23/09/2025 |  |
 | [indiameme](https://github.com/rajeet-04/indiameme) | Public | HTML | 21/09/2025 |  |
 | [SEMiCOLONS](https://github.com/rajeet-04/SEMiCOLONS) | Private | Python | 21/09/2025 | MIT |
 | [classroom-backend](https://github.com/rajeet-04/classroom-backend) | Private | Python | 21/09/2025 |  |
-| [technologia.uem.edu.in](https://github.com/iemaserver/technologia.uem.edu.in) | Public | JavaScript | 17/08/2025 |  |
 | [poster](https://github.com/rajeet-04/poster) | Public | HTML | 31/07/2025 |  |
-| [portfolio](https://github.com/rajeet-04/portfolio) | Public (fork) | - | 24/07/2025 |  |
 | [backend](https://github.com/rajeet-04/backend) | Private | Python | 16/06/2025 |  |
 | [OFFLINE_FILE_TRANSFER](https://github.com/rajeet-04/OFFLINE_FILE_TRANSFER) | Public | JavaScript | 15/06/2025 |  |
 | [testtt](https://github.com/rajeet-04/testtt) | Private | JavaScript | 10/06/2025 |  |
@@ -185,11 +239,11 @@ Below is a combined list (public + private) pulled from your GitHub summary. Thi
 | [my_hugo_site](https://github.com/rajeet-04/my_hugo_site) | Private | HTML | 27/02/2025 |  |
 | [hack](https://github.com/rajeet-04/hack) | Public | Python | 08/02/2025 |  |
 | [efy](https://github.com/rajeet-04/efy) | Public | - | 08/02/2025 |  |
-| [rag](https://github.com/rajeet-04/rag) | Public | Python | 22/01/2025 |  |
 | [skills-introduction-to-github](https://github.com/rajeet-04/skills-introduction-to-github) | Public | - | 19/12/2024 | MIT |
 | [test](https://github.com/rajeet-04/test) | Private | CSS | 24/10/2024 |  |
 
 <!-- REPO_TABLE_END -->
+
 
 
 
