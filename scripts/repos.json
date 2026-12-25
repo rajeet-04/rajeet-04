@@ -1,0 +1,42 @@
+{
+  "featured": ["JUKES", "ringquad", "INTENTFENCE", "TIDE_BACKEND", "ascii-math-art", "grag-edge"],
+  "hidden": ["rajeet-04", "ME", "bizz", "efy", "web", "signin", "skills-introduction-to-github"],
+  "groups": {
+    "Robotics and embedded": ["biovolt-meta", "IoT", "ros-sensor-integration", "ros-movement", "AI-traffic-system"],
+    "AI and data": ["GRAG-AI", "SIH162", "TIDE-PREDICTION", "BlindUnfold", "OmniRom", "rag"],
+    "Apps and media": ["Hopper", "E2Eclipse", "musox_frontend_v2", "musox_archive"],
+    "Web platforms": ["BizzChat", "RESCURE", "dogfood-platform", "Payroll-AI-webapp", "uni-grade-marking-system", "OFFLINE_FILE_TRANSFER", "sync-video-frontend", "sync-video-backend", "rash"]
+  },
+  "about": {
+    "JUKES": "Music player for Android and desktop with recommendations, offline playback and synced lyrics.",
+    "ringquad": "A quadrotor whose ring propellers fold down into wheels. ROS 2 Jazzy and Gazebo Harmonic.",
+    "INTENTFENCE": "Runtime authorization for AI agents: a separate gateway decides which tool calls may run.",
+    "TIDE_BACKEND": "Tide prediction for the Hooghly estuary, combining least squares with an LSTM.",
+    "ascii-math-art": "ASCII art made from equations, in Python and Rust.",
+    "grag-edge": "Offline-first semantic memory for industrial inspection robots, built on Qdrant Edge.",
+    "biovolt-meta": "BioVolt: ESP32 firmware, backend, simulator and web app.",
+    "IoT": "Remote control of AC appliances with an ESP32, Node.js and Next.js.",
+    "ros-sensor-integration": "LiDAR, camera and IMU simulation in Gazebo with ROS 2.",
+    "ros-movement": "A four-wheeled robot you drive with WASD in Gazebo.",
+    "AI-traffic-system": "Traffic signal detection and driving decisions with cooperating agents.",
+    "GRAG-AI": "Hybrid graph retrieval backend using Neo4j and ChromaDB.",
+    "SIH162": "THERMIS: detects and triages industrial fires from satellite data.",
+    "TIDE-PREDICTION": "Tide prediction API with harmonic analysis and weather corrections.",
+    "BlindUnfold": "Real-time vision assistance web app for visually impaired students.",
+    "OmniRom": "Converts text in any script to Latin characters.",
+    "rag": "Question answering over your own documents with ChromaDB and a local model.",
+    "Hopper": "Offline-first Android guide to Durga Puja and Jagaddhatri Puja pandals.",
+    "E2Eclipse": "Android app written in Kotlin.",
+    "musox_frontend_v2": "Web front end for the Musox music platform.",
+    "musox_archive": "The earlier Musox.",
+    "BizzChat": "Order management over WhatsApp for small Indian businesses.",
+    "RESCURE": "Stray animal rescue platform that scores reports by urgency.",
+    "dogfood-platform": "Self-hosted hackathon submission and judging platform.",
+    "Payroll-AI-webapp": "Payroll management with Next.js, FastAPI and Supabase.",
+    "uni-grade-marking-system": "University grade and exam management site.",
+    "OFFLINE_FILE_TRANSFER": "Peer-to-peer file transfer without internet access.",
+    "sync-video-frontend": "Client for watching video in sync.",
+    "sync-video-backend": "Server for watching video in sync.",
+    "rash": "Source of portfolio.rajeet.in."
+  }
+}

@@ -289,11 +289,38 @@ ${days[best].n ? `<text class="fg s rise" x="${Math.min(Math.max(X(best), 110), 
 @keyframes ping{0%{opacity:.9;transform:scale(1)}70%,100%{opacity:0;transform:scale(3.2)}}`);
 }
 
+function headerCard(t) {
+  const roles = ['Robotics and AI engineer', 'Full-stack intern at tautomatic.ai', 'Android developer'];
+  const slot = 3;
+  // Dot field on the right; a brightness wave crosses it diagonally.
+  let dots = '';
+  for (let c = 0; c < 16; c++) {
+    for (let r = 0; r < 7; r++) {
+      const cx = 512 + c * 20;
+      const cy = 30 + r * 20;
+      dots += `<circle cx="${cx}" cy="${cy}" r="2" fill="${t.grid}"/><circle class="loop wave" cx="${cx}" cy="${cy}" r="3" fill="${t.accent}" opacity="0" ${delay((c + r) * 0.12)}/>`;
+    }
+  }
+  const body = `
+${dots}
+<clipPath id="name"><rect class="reveal" x="32" y="30" width="460" height="70"/></clipPath>
+<g clip-path="url(#name)"><text x="32" y="82" class="fg" font-size="48" font-weight="700">Rajeet Ash</text></g>
+${roles.map((r, i) => `<text x="33" y="126" class="muted role${i ? ' later' : ''}" font-size="20" ${delay(i * slot)}>${r}</text>`).join('\n')}`;
+  return card(t, 180, 'Rajeet Ash. Robotics and AI engineer, full-stack engineer intern at tautomatic.ai, Android developer.', body, `
+.reveal{transform-origin:32px 0;animation:wipe 1.1s .2s cubic-bezier(.65,0,.35,1) backwards}
+@keyframes wipe{from{transform:scaleX(0)}}
+.later{opacity:0}
+.role{animation:role ${roles.length * slot}s cubic-bezier(.16,1,.3,1) infinite both}
+@keyframes role{0%{opacity:0;transform:translateY(14px)}6%,30%{opacity:1;transform:translateY(0)}34%,100%{opacity:0;transform:translateY(-14px)}}
+.wave{animation:wave 5s ease-in-out infinite}
+@keyframes wave{0%,30%,100%{opacity:0}12%{opacity:.85}}`);
+}
+
 async function main() {
   if (!token) throw new Error('Set GH_PAT or GITHUB_TOKEN.');
   const data = await fetchData();
   fs.mkdirSync(OUT, { recursive: true });
-  const cards = { stats: statsCard, languages: languagesCard, activity: activityCard };
+  const cards = { header: headerCard, stats: statsCard, languages: languagesCard, activity: activityCard };
   for (const [name, build] of Object.entries(cards)) {
     for (const [theme, t] of Object.entries(THEMES)) {
       fs.writeFileSync(path.join(OUT, `${name}-${theme}.svg`), build(t, data));
