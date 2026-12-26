@@ -18,14 +18,14 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,san
 <text x="814" y="40" text-anchor="end" class="muted s">By bytes of code, forks excluded</text>
 <clipPath id="bar"><rect x="32" y="60" width="782" height="14" rx="7"/></clipPath>
 <g clip-path="url(#bar)">
-<rect class="seg" x="32.00" y="60" width="346.05" height="14" fill="#3572A5" style="transform-origin:32.00px 0;animation-delay:0.20s"/>
-<rect class="seg" x="380.05" y="60" width="208.68" height="14" fill="#3178c6" style="transform-origin:380.05px 0;animation-delay:0.30s"/>
-<rect class="seg" x="590.73" y="60" width="109.33" height="14" fill="#A97BFF" style="transform-origin:590.73px 0;animation-delay:0.40s"/>
-<rect class="seg" x="702.05" y="60" width="53.95" height="14" fill="#f1e05a" style="transform-origin:702.05px 0;animation-delay:0.50s"/>
-<rect class="seg" x="758.00" y="60" width="11.88" height="14" fill="#e34c26" style="transform-origin:758.00px 0;animation-delay:0.60s"/>
-<rect class="seg" x="771.88" y="60" width="8.80" height="14" fill="#663399" style="transform-origin:771.88px 0;animation-delay:0.70s"/>
-<rect class="seg" x="782.68" y="60" width="4.66" height="14" fill="#89e051" style="transform-origin:782.68px 0;animation-delay:0.80s"/>
-<rect class="seg" x="789.34" y="60" width="22.66" height="14" fill="#59636e" style="transform-origin:789.34px 0;animation-delay:0.90s"/>
+<rect class="seg" x="32.00" y="60" width="345.89" height="14" fill="#3572A5" style="transform-origin:32.00px 0;animation-delay:0.20s"/>
+<rect class="seg" x="379.89" y="60" width="208.58" height="14" fill="#3178c6" style="transform-origin:379.89px 0;animation-delay:0.30s"/>
+<rect class="seg" x="590.47" y="60" width="109.28" height="14" fill="#A97BFF" style="transform-origin:590.47px 0;animation-delay:0.40s"/>
+<rect class="seg" x="701.75" y="60" width="54.28" height="14" fill="#f1e05a" style="transform-origin:701.75px 0;animation-delay:0.50s"/>
+<rect class="seg" x="758.03" y="60" width="11.87" height="14" fill="#e34c26" style="transform-origin:758.03px 0;animation-delay:0.60s"/>
+<rect class="seg" x="771.90" y="60" width="8.80" height="14" fill="#663399" style="transform-origin:771.90px 0;animation-delay:0.70s"/>
+<rect class="seg" x="782.70" y="60" width="4.65" height="14" fill="#89e051" style="transform-origin:782.70px 0;animation-delay:0.80s"/>
+<rect class="seg" x="789.35" y="60" width="22.65" height="14" fill="#59636e" style="transform-origin:789.35px 0;animation-delay:0.90s"/>
 <rect class="loop sheen" x="-90" y="60" width="90" height="14" fill="url(#gloss)"/>
 </g>
 <linearGradient id="gloss"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
