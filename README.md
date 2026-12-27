@@ -33,7 +33,7 @@ More than ten web and Android apps for clients with React, Next.js, TypeScript a
 <td width="50%" valign="top">
 <a href="https://github.com/rajeet-04/JUKES"><b>JUKES</b></a><br>
 Music player for Android and desktop with recommendations, offline playback and synced lyrics.<br>
-<sub>Kotlin · 6 ★</sub>
+<sub>Kotlin · 7 ★</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/rajeet-04/ringquad"><b>ringquad</b></a><br>
